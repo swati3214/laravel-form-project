@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use  App\Http\Controllers\UserControllerForm;
 // use  App\Http\Controllers\FormController;
 // use App\Http\Controllers\UserController;
 // use App\Http\Controllers\User_Admin_COntroller ;
@@ -58,3 +59,4 @@ use Illuminate\Support\Facades\Route;
 // // from firm action 
 // Route::post('add_adv_user',[advformcontroller::class,'add_adv_user']);
 Route ::view('reg_form','userform');
+Route::post('user_form',[UserControllerForm::class,'submit']);
